@@ -1,4 +1,4 @@
-# Hi, I'm Arghadeep Mandal 👋
+# Hi, I'm 👋
 
 ## Senior Business Analyst | Data Science & Analytics | Project Management | Product Management
 
