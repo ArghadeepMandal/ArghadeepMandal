@@ -1,45 +1,46 @@
-Hi, 
-# Arghadeep Mandal
+# Hi, I'm Arghadeep Mandal 👋
 
-## Senior Business Analyst | Data Scientist | Project manager | Product manager
+## Senior Business Analyst | Data Science & Analytics | Project Management | Product Management
 
-- **Current Position:** Senior Business Analyst at Framysis, specializing in data analysis and analytics in the project management domain.
+I work at the intersection of business strategy, data analytics, technology, and project management, with experience across multiple industries and business domains.
 
-- **Education:** 
-  - Bachelor of Technology in Chemical Engineering, Jadavpur University, 2017
+### 💼 Current Position
+**Senior Business Analyst at Framysis**
+- Specializing in data analysis, business analysis, and analytics within the project management domain.
 
-- **Skills:**
-  - Data Analysis
-  - Project Management
-  - Data Science
-  - Data Visualization
-  - Advanced Digital Marketing
+### 🎓 Education
+- **Bachelor of Technology (B.Tech.) in Chemical Engineering** — Jadavpur University, 2017.
 
-- **Professional Experience:**
+### 🛠️ Skills & Expertise
+- Data Analysis & Business Analytics
+- Project Management
+- Data Science & Machine Learning
+- Data Visualization
+- Business Strategy & Analysis
+- Product Management
+- Advanced Digital Marketing
 
-- **Projects:**
-  - SaaS model through AI and ML for a startup, Healthcare, Export and Import, and e-commerce clients for strategy and anlysis
-  - Healthcare and entertainment industry-based projects related to strategy and analytics
-  - Export and import business zero to final stage of implementation in terms of data analysis and business analysis
-  - 10+ clinet served in differnt sector and domain
+### 🚀 Projects & Industry Experience
+- **AI & ML / SaaS:** Worked on SaaS business models leveraging AI and ML for startup, healthcare, export-import, and e-commerce clients, focusing on strategy and analytics.
+- **Healthcare & Entertainment:** Industry-specific projects involving business strategy, data analysis, and analytics.
+- **Export & Import:** End-to-end business implementation, from initial planning to execution, with a focus on business and data analysis.
+- **Cross-Industry Experience:** Served 10+ clients across different sectors and business domains.
 
-- **Certifications:**
-  - Python in Data Science by IIT Madras of NPTEL
-  - Junior project manager by BVOP
-  - Python for Data science from IBM
+### 📜 Certifications
+- Introduction to machine learning — IIT Madras (NPTEL)
+- Mathematical foundations of machine learning — IISc Bangalore (NPTEL)
+- Artificial Intelligence concepts and techniques — IISc Bangalore (NPTEL)
+- Project Management — IIT Roorkee (NPTEL)
+- Python in Data Science — IIT Madras (NPTEL)
+- Junior Project Manager — BVOP
+- Python for Data Science — IBM
 
-- **Personal Development:**
-  - Actively pursuing knowledge and practice in the data science domain.
+### 📚 Continuous Learning
+Actively expanding my knowledge and practical capabilities in data science, machine learning, predictive analytics, and emerging technologies.
 
-- **Extracurriculars:**
-  - District, state-level performer in painting, guitar and theatre, national and international nominee for our start-up and domain
+### 🎨 Beyond Work
+- District- and state-level performer in painting, guitar, and theatre.
+- National and international nominations for startup and domain-related achievements.
 
-- **Contact:**
-  - Email: mailatarghadeep@gmail.com
-
-
-
-<!---
-ArghadeepMandal/ArghadeepMandal is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### 📬 Contact
+- **Email:** mailatarghadeep@gmail.com
