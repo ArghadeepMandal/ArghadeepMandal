@@ -1,4 +1,4 @@
-# Hi, I'm 👋
+# Hi, I'm a 👋
 
 ## Senior Business Analyst | Data Science & Analytics | Project Management | Product Management
 
